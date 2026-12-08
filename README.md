@@ -18,6 +18,8 @@ A small static site hosted free on GitHub Pages. Page text is written in Markdow
 | `food-water.md` | Storing water for emergencies, a sub-page of Food at `/food/water/`. |
 | `food-growing.md`, `food-preserving.md`, `food-animals.md`, `food-pest-control.md`, `food-cooking-at-scale.md` | The Food sub-pages, under `/food/`. |
 | `travel-bag.md`, `holiday-box.md`, `cooking-box.md`, `food-box.md`, `bedding-box.md`, `dog-box.md` | Be ready sub-pages: the travel bag, the holiday let box, the outdoor cooking box, the food box, the bedding box and the dog box. |
+| `know-your-area.md` | The Know your area section page, at `/know-your-area/`, with the list of what to map and useful websites. |
+| `area-find-it.md`, `area-paper-maps.md`, `area-make-it-last.md` | The Know your area sub-pages: searching OpenStreetMap with Overpass Turbo, printed resource books and OS maps, and making maps weatherproof. |
 | `staying-safe.md`, `safe-home.md`, `safe-community.md`, `safe-personal.md`, `safe-law.md`, `safe-domestic-abuse.md`, `safe-scams.md` | The Staying safe section, under `/staying-safe/`. |
 | `assets/checklists/` | Editable Word checklists for the travel bag and each box, linked from each page. If you change a list on the site, update the matching checklist too: open it in Word or LibreOffice, edit, and save it back under the same name. |
 | `assets/images/` | Pictures used on the site. Item pictures for the box pages are in `assets/images/items/`. The cartoons at the top of the pages are original SVG drawings in `assets/images/illustrations/`, shared under CC BY-SA 4.0 like the text. |

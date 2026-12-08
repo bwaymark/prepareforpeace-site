@@ -28,6 +28,16 @@ Websites and books we recommend for preparing well. We only list things that som
 - [Citizens' Band (CB) radio](https://www.ofcom.org.uk/spectrum/radio-equipment/citizens-band-radio), Ofcom. The official UK rules for licence-free CB radio.
 - [PMR446 information sheet](https://www.ofcom.org.uk/__data/assets/pdf_file/0025/85156/ir_2009_analogue_and_digita1.pdf), Ofcom. The official UK rules for licence-free PMR446 radios.
 
+### Maps and knowing your area
+
+- [OpenStreetMap](https://www.openstreetmap.org/). The free, volunteer-built map of the world.
+- [Overpass Turbo](https://overpass-turbo.eu/). Searches OpenStreetMap and exports the results. Our [Know your area](/know-your-area/) guide has a ready-made search.
+- [QGIS](https://qgis.org/). Free mapping software for making your own printed maps.
+- [OS Open Zoomstack](https://www.ordnancesurvey.co.uk/products/os-open-zoomstack), Ordnance Survey. Free background mapping to use in QGIS.
+- [Ordnance Survey shop](https://shop.ordnancesurvey.co.uk/). Explorer and Landranger maps, including weatherproof [Active editions](https://shop.ordnancesurvey.co.uk/active-maps).
+- [OsmAnd](https://osmand.net/). A phone app that works with downloaded maps and no signal.
+- [SplashMaps](https://www.splash-maps.com/). Ordnance Survey and OpenStreetMap maps printed on washable, weatherproof fabric.
+
 ### Health and medicine
 
 - [HealthWiki](https://en.hesperian.org/hhg/HealthWiki), Hesperian Health Guides. Free online versions of the health books listed below, and many more.

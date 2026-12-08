@@ -17,7 +17,7 @@ The most reliable ways of keeping in touch need no power and no equipment at all
 - **Noticeboards.** Where to put one, what to post, and how to keep information accurate.
 - **Meeting points.** Agreeing where people gather and at what times when there is no other way to talk.
 - **Window signs.** Simple cards that let a household say "we are fine" or "we need help".
-- **Local maps.** Marking water points, warm spaces and the homes of people who may need a check.
+- **[Local maps](/know-your-area/).** Marking water points, warm spaces and the homes of people who may need a check.
 - **Rumour control.** How to check a message before you pass it on.
 
 {% include peacemakers.html %}

@@ -219,3 +219,8 @@ blockquote p + p { margin-top: .4rem; font: 400 .9rem/1.4 "Inter", system-ui, sa
 /* Verse quotations */
 blockquote.verse { font-style: italic; }
 blockquote.verse p + p { font-style: normal; }
+
+/* Code blocks, such as the map search on Know your area */
+.content pre { background: var(--field); border: 1px solid var(--rule); border-radius: 8px; padding: .75rem 1rem; overflow-x: auto; max-width: 100%; font: 400 .85rem/1.5 ui-monospace, Menlo, Consolas, monospace; }
+.content code { font: 400 .9em/1 ui-monospace, Menlo, Consolas, monospace; }
+.content pre code { font: inherit; }

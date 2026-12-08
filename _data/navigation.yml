@@ -51,6 +51,16 @@
 - title: Word of mouth
   url: /word-of-mouth/
   summary: Keeping in touch with no power and no signal
+- title: Know your area
+  url: /know-your-area/
+  summary: Mapping water, food and supplies near you
+  children:
+    - title: Finding what is near you
+      url: /know-your-area/find-it/
+    - title: Paper maps and resource books
+      url: /know-your-area/paper-maps/
+    - title: Making maps that last
+      url: /know-your-area/make-it-last/
 - title: Health
   url: /health/
   summary: First aid, dental care and pets
